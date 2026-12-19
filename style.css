@@ -148,7 +148,7 @@ h3 { font-size: 1.7rem; }
 
 /* Turmas */
 .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
-.card { background: var(--azul-escuro); border-radius: var(--raio); overflow: hidden; display: flex; flex-direction: column; }
+.card { background: var(--azul-escuro); border-radius: var(--raio); overflow: hidden; display: flex; flex-direction: column; border-top: 4px solid var(--amarelo); }
 .card img { aspect-ratio: 16/10; object-fit: cover; object-position: center 30%; width: 100%; }
 .card__corpo { padding: 1.6rem 1.6rem 1.8rem; display: flex; flex-direction: column; gap: .6rem; flex: 1; }
 .card__corpo p { opacity: .85; }
