@@ -96,13 +96,16 @@ h3 { font-size: 1.7rem; }
 }
 .hero__bg {
   position: absolute; inset: 0;
-  background: url('img/treino-02.jpg') 62% center / cover no-repeat;
+  background: url('img/bola-01.jpg') 75% center / cover no-repeat;
 }
 .hero__bg::after {
   content: ''; position: absolute; inset: 0;
   background:
-    linear-gradient(90deg, rgba(10,22,48,.92) 0%, rgba(10,22,48,.55) 45%, rgba(10,22,48,.1) 100%),
-    linear-gradient(0deg, rgba(10,22,48,.95) 0%, rgba(10,22,48,0) 40%);
+    linear-gradient(90deg, rgba(10,22,48,1) 0%, rgba(10,22,48,.35) 40%, rgba(10,22,48,0) 70%),
+    linear-gradient(0deg, rgba(10,22,48,.9) 0%, rgba(10,22,48,0) 35%);
+}
+@media (min-width: 901px) {
+  .hero__bg { left: 38%; background-position: center; }
 }
 .hero__conteudo { position: relative; padding-top: 120px; padding-bottom: 3rem; max-width: 1140px; }
 .hero .kicker { color: var(--amarelo); }
@@ -246,6 +249,7 @@ h3 { font-size: 1.7rem; }
 
 /* ---------- Responsivo ---------- */
 @media (max-width: 900px) {
+  .hero__bg::after { background: linear-gradient(0deg, rgba(10,22,48,.95) 0%, rgba(10,22,48,.72) 45%, rgba(10,22,48,.55) 100%); }
   .menu-btn { display: block; }
   .menu {
     position: absolute; top: 72px; left: 0; right: 0;
@@ -267,7 +271,7 @@ h3 { font-size: 1.7rem; }
   .cta__links { justify-content: center; }
 }
 @media (max-width: 600px) {
-  .hero__bg { background-position: 70% center; }
+  .hero__bg { background-position: 62% center; }
   .hero__dados { grid-template-columns: 1fr; }
   .hero__dados div { border-left: 0; padding: .7rem 0; border-top: 1px solid rgba(255,255,255,.15); }
   .hero__dados div:first-child { border-top: 0; }
